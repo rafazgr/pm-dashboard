@@ -1,0 +1,11 @@
+# Normalize line endings to LF (recommended for WSL/Linux-first repos)
+* text=auto eol=lf
+
+# Common text files
+*.py   text eol=lf
+*.sh   text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.ini  text eol=lf
+*.md   text eol=lf
+*.sql  text eol=lf

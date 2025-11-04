@@ -1,0 +1,61 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.egg-info/
+.eggs/
+.dist-info/
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# ---- Editors/IDE ----
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Tests / Coverage ----
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Env & secrets ----
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Project-specific env files (ensure these exist as examples if needed)
+.env.api
+.env.db
+
+# ---- Local storage for uploaded documents ----
+local_storage/
+**/local_storage/
+
+# ---- Alembic cache ----
+alembic/versions/__pycache__/
+
+# ---- Docker ----
+docker-compose.override.yml
+*.pid

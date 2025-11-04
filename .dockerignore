@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.local/
+.git/
+.env*
+local_storage/
+dist/
+.coverage
+.pytest_cache/

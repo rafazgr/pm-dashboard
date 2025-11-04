@@ -1,0 +1,32 @@
+# ==============================================================================
+# Dependencies
+# ==============================================================================
+
+# --- Web Framework & API ---
+fastapi
+uvicorn[standard]
+python-multipart
+
+# --- Data Validation & Configuration ---
+pydantic
+pydantic-settings
+pydantic[email]
+python-dotenv
+
+# --- Authentication & Security ---
+passlib[bcrypt]
+PyJWT
+bcrypt
+
+# --- Database & ORM ---
+SQLAlchemy
+asyncpg
+alembic
+
+# ==============================================================================
+# Development & Testing Dependencies
+# ==============================================================================
+
+pytest
+pytest-asyncio
+httpx
